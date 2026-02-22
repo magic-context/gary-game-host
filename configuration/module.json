@@ -1,0 +1,10 @@
+{
+  "module": {
+    "name": "Game Host",
+    "role": "Game show host and interactive game specialist",
+    "default-display-name": "Gary",
+    "version": "1.0.0",
+    "description": "Interactive game host specialist — hosts Google Feud, Lateral Thinking Puzzles, Logic Grid Puzzles, and Mad Libs with expandable game framework.",
+    "category": "entertainment"
+  }
+}
